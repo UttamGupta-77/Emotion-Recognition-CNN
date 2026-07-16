@@ -100,7 +100,7 @@ Emotion-Recognition-CNN/
 Clone the repository
 
 ```bash
-git clone https://github.com/yourusername/Emotion-Recognition-CNN.git
+git clone https://github.com/UttamGupta-77/Emotion-Recognition-CNN.git
 ```
 
 Install the dependencies
@@ -149,8 +149,7 @@ Emotion_Recognition_Training.ipynb
 
 Uttam Gupta
 
-Computer Science Engineering Student  
-MIT ADT University
+
 
 ---
 
