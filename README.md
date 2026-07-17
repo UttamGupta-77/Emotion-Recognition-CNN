@@ -1,22 +1,22 @@
-# 😊 Real-Time Facial Emotion Recognition using CNN
+#  Real-Time Facial Emotion Recognition using CNN
 
 A deep learning project that detects human facial emotions in real time using a Convolutional Neural Network (CNN), TensorFlow, and OpenCV. The model is trained on the FER2013 dataset and predicts seven facial emotions from live webcam input.
 
 ---
 
-## 📌 Features
+##  Features
 
-- 🎥 Real-time emotion detection using webcam
-- 😀 Detects 7 facial emotions
-- 🧠 CNN trained on FER2013 dataset
-- 👤 Face detection using Haar Cascade
-- 📈 Confidence score displayed for each prediction
-- 📓 Complete training notebook included
-- 💻 Deployable using Python and OpenCV
+-  Real-time emotion detection using webcam
+-  Detects 7 facial emotions
+-  CNN trained on FER2013 dataset
+-  Face detection using Haar Cascade
+-  Confidence score displayed for each prediction
+-  Complete training notebook included
+-  Deployable using Python and OpenCV
 
 ---
 
-## 🛠 Technologies Used
+## Technologies Used
 
 - Python
 - TensorFlow / Keras
@@ -29,7 +29,7 @@ A deep learning project that detects human facial emotions in real time using a 
 
 ---
 
-## 📂 Dataset
+##  Dataset
 
 **FER2013 (Facial Expression Recognition 2013)**
 
@@ -47,7 +47,7 @@ The dataset contains grayscale facial images of size **48×48 pixels** belonging
 
 ---
 
-## 🧠 CNN Architecture
+##  CNN Architecture
 
 The custom CNN consists of:
 
@@ -68,7 +68,7 @@ Output:
 
 ---
 
-## 📊 Model Performance
+##  Model Performance
 
 | Metric | Value |
 |---------|-------|
@@ -79,7 +79,7 @@ The model performs well for Happy and Neutral expressions while providing a stro
 
 ---
 
-## 📁 Project Structure
+##  Project Structure
 
 ```text
 Emotion-Recognition-CNN/
@@ -95,7 +95,7 @@ Emotion-Recognition-CNN/
 
 ---
 
-## 🚀 Installation
+##  Installation
 
 Clone the repository
 
@@ -117,7 +117,7 @@ python real_time_detection.py
 
 ---
 
-## 📈 Training
+##  Training
 
 The CNN was trained using:
 
@@ -135,7 +135,7 @@ Emotion_Recognition_Training.ipynb
 
 ---
 
-## 🔮 Future Improvements
+##  Future Improvements
 
 - Increase model accuracy using Transfer Learning
 - Face alignment before prediction
@@ -145,7 +145,7 @@ Emotion_Recognition_Training.ipynb
 
 ---
 
-## 👨‍💻 Author
+##  Author
 
 Uttam Gupta
 
@@ -153,4 +153,4 @@ Uttam Gupta
 
 ---
 
-⭐ If you found this project useful, consider giving it a star.
+ If you found this project useful, consider giving it a star.
