@@ -93,29 +93,7 @@ Emotion-Recognition-CNN/
 └── .gitignore
 ```
 
----
 
-##  Installation
-
-Clone the repository
-
-```bash
-git clone https://github.com/UttamGupta-77/Emotion-Recognition-CNN.git
-```
-
-Install the dependencies
-
-```bash
-pip install -r requirements.txt
-```
-
-Run the application
-
-```bash
-python real_time_detection.py
-```
-
----
 
 ##  Training
 
@@ -149,8 +127,3 @@ Emotion_Recognition_Training.ipynb
 
 Uttam Gupta
 
-
-
----
-
- If you found this project useful, consider giving it a star.
